@@ -13,7 +13,7 @@ const site = {
 
   // Use a business address on your own domain (e.g. export@anandcreationsexports.com),
   // not the address you use for Etsy.
-  email: "anandcreationsexports@gmail.com",
+  email: "export@anandcreationsexports.com",
 
   // Full international number, digits only, no + or spaces (e.g. 919811122233).
   // Use a number that is NOT the one on your Etsy shop.
