@@ -205,8 +205,13 @@ export default function Home() {
                 <img src="/images/expo-buyer.jpg" alt="Going through designs with a buyer at the Anand Creations stand" />
                 <img src="/images/fair-welcome.jpg" alt={`${site.founder} welcoming a guest at the Anand Creations stand`} />
                 <img src="/images/fair-guests.jpg" alt={`${site.founder} with guests at the Anand Creations stand`} />
+                <img src="/images/press-ani.jpg" className="wide" alt={`${site.founder} interviewed by ANI at the Anand Creations stand`} />
+                <img src="/images/fair-stand-1.jpg" alt="Chain-stitch rugs and cushion covers on display at the Anand Creations stand" />
+                <img src="/images/fair-stand-2.jpg" alt="Floral chain-stitch rugs and cushions at the Anand Creations stand" />
+                <img src="/images/showroom-1.jpg" alt="Hand-knotted carpets in the showroom" />
+                <img src="/images/showroom-2.jpg" alt="Stacks of hand-knotted carpets and rugs in the showroom" />
               </div>
-              <figcaption>{site.founder} with buyers and guests at the Anand Creations stand.</figcaption>
+              <figcaption>{site.founder} with buyers and guests at the Anand Creations stand, speaking to ANI at a trade fair, and the carpet showroom.</figcaption>
             </figure>
             <div>
               <p className="eyebrow">Heritage</p>
