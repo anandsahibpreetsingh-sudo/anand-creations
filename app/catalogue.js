@@ -61,6 +61,8 @@ export const PRODUCTS = [
   { code: "AC-136", name: "Ink Zebra & Zigzag", look: "modern", type: "Cushion cover", image: "/catalogue/ac-136.jpg", material: CUSHION, sizes: CUSHION_SIZES },
   { code: "AC-137", name: "Monochrome Quatrefoil Pair", look: "modern", type: "Cushion cover", image: "/catalogue/ac-137.jpg", material: CUSHION, sizes: CUSHION_SIZES },
   { code: "AC-138", name: "Orange Cube & Stripe Pair", look: "modern", type: "Cushion cover", image: "/catalogue/ac-138.jpg", material: CUSHION, sizes: CUSHION_SIZES },
+  { code: "AC-139", name: "Santorini Photo Print Set", look: "modern", type: "Cushion cover", image: "/catalogue/ac-139.jpg", material: "Digitally printed cotton cushion covers; custom photo prints on request.", sizes: CUSHION_SIZES },
+  { code: "AC-140", name: "Monochrome Tribal Mix", look: "modern", type: "Cushion cover", image: "/catalogue/ac-140.jpg", material: "Printed, embroidered and tufted cotton cushion covers.", sizes: CUSHION_SIZES },
   { code: "AC-201", name: "Bird Garden", look: "botanical", type: "Rug", image: "/catalogue/ac-201.jpg", material: RUG, sizes: RUG_SIZES },
   { code: "AC-202", name: "Wildflower Ivory", look: "botanical", type: "Rug", image: "/catalogue/ac-202.jpg", material: RUG, sizes: RUG_SIZES },
   { code: "AC-203", name: "Saffron Garden", look: "botanical", type: "Rug", image: "/catalogue/ac-203.jpg", material: RUG, sizes: RUG_SIZES },
