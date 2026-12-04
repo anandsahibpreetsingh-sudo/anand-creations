@@ -125,7 +125,8 @@ export default function Home() {
               </p>
               <p>
                 Designs are printed onto a cotton base from carved blocks, then
-                stitched freehand. A single rug can take several weeks.
+                stitched freehand by artisan families in Kashmir, many of whom have
+                passed the craft down for generations. A single rug can take several weeks.
               </p>
               <p>
                 Our hand-knotted carpets are tied knot by knot on the loom, in
@@ -133,10 +134,12 @@ export default function Home() {
               </p>
             </div>
             <div className="craft-images">
-              <img src="/images/yarn.jpg" alt="Hand-dyed wool yarns ready for stitching" />
-              <img src="/images/detail-abstract-silk.jpg" alt="Close-up of silk chain-stitch on the Abstract Love cushion cover" />
+              <img src="/images/artisans-group.jpg" className="c-wide" alt="Kashmiri artisans hand-embroidering a large crewel piece together" />
+              <img src="/images/artisan-master.jpg" className="c-two" alt="A master artisan working chain-stitch by hand with an aari hook" />
+              <img src="/images/detail-loops.jpg" className="c-tall" alt="Close-up of tight wool chain-stitch loops filling a medallion" />
+              <img src="/images/detail-confetti.jpg" alt="Close-up of colourful wool chain-stitch on the Confetti Circles rug" />
+              <img src="/images/detail-mustard.jpg" alt="Close-up of mustard, navy and grey chain-stitch on a cushion cover" />
               <img src="/images/detail-bird-garden.jpg" alt="Close-up of birds and leaves in wool chain-stitch on a saffron rug" />
-              <img src="/images/detail-silk.jpg" alt="Close-up of silk chain-stitch on a cushion cover" />
             </div>
           </div>
         </section>

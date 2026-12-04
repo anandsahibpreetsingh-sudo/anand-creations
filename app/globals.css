@@ -101,8 +101,11 @@ p { margin: 0 0 1em; }
 .craft { background: var(--ink); color: var(--ivory); padding: clamp(64px, 9vw, 120px) 0; }
 .craft-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
 .craft-copy p { color: #d8cfc1; max-width: 46ch; }
-.craft-images { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.craft-images { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .craft-images img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+.craft-images img.c-wide { grid-column: 1 / -1; aspect-ratio: 16/9; }
+.craft-images img.c-two { grid-column: span 2; aspect-ratio: 3/2; }
+.craft-images img.c-tall { aspect-ratio: auto; height: 100%; }
 
 /* capabilities */
 .caps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 2.5rem; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
