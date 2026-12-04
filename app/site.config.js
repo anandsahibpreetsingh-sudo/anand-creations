@@ -11,7 +11,7 @@ const site = {
   founder: "Gurpreet Singh Anand",
   city: "New Delhi, India",
 
-  // Use a business address on your own domain (e.g. export@anandcreations.com),
+  // Use a business address on your own domain (e.g. export@anandcreationsexports.com),
   // not the address you use for Etsy.
   email: "anandcreationsexports@gmail.com",
 
@@ -24,7 +24,7 @@ const site = {
   address: "",
 
   // Your live web address, used for sharing previews.
-  url: "https://www.anandcreations.com",
+  url: "https://www.anandcreationsexports.com",
 };
 
 export default site;

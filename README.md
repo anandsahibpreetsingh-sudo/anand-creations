@@ -8,7 +8,7 @@ your heritage, and an inquiry form.
 
 Open `app/site.config.js` and change:
 
-- `email`: a business address (ideally on your own domain, e.g. export@anandcreations.com)
+- `email`: a business address (ideally on your own domain, e.g. export@anandcreationsexports.com)
 - `whatsapp`: the full number, digits only (e.g. 919811122233)
 - `phoneDisplay`, `address`, `city`
 - `url`: your live domain
@@ -36,7 +36,7 @@ Categories are: `rugs`, `runners`, `cushions`, `contemporary`.
 
 1. Create a new GitHub repository (e.g. `anand-creations`) and push this folder to it.
 2. In Vercel: **Add New → Project**, import the repository, and press **Deploy**.
-3. In Vercel's project **Settings → Domains**, add your domain (e.g. anandcreations.com)
+3. In Vercel's project **Settings → Domains**, add your domain (e.g. anandcreationsexports.com)
    and follow the DNS steps it shows.
 
 ## About the inquiry form
