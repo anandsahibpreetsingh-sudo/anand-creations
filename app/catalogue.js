@@ -55,6 +55,7 @@ export const PRODUCTS = [
   { code: "AC-130", name: "Terracotta Wave & Star Set", look: "modern", type: "Cushion cover", image: "/catalogue/ac-130.jpg", material: CUSHION, sizes: CUSHION_SIZES },
   { code: "AC-131", name: "Cube & Petal Geometric Set", look: "modern", type: "Cushion cover", image: "/catalogue/ac-131.jpg", material: CUSHION, sizes: CUSHION_SIZES },
   { code: "AC-132", name: "Navy & Grey Geometric Set", look: "modern", type: "Cushion cover", image: "/catalogue/ac-132.jpg", material: CUSHION, sizes: CUSHION_SIZES },
+  { code: "AC-133", name: "Cubist Faces Collection", look: "modern", type: "Cushion cover", image: "/catalogue/ac-133.jpg", material: CUSHION, sizes: CUSHION_SIZES },
   { code: "AC-201", name: "Bird Garden", look: "botanical", type: "Rug", image: "/catalogue/ac-201.jpg", material: RUG, sizes: RUG_SIZES },
   { code: "AC-202", name: "Wildflower Ivory", look: "botanical", type: "Rug", image: "/catalogue/ac-202.jpg", material: RUG, sizes: RUG_SIZES },
   { code: "AC-203", name: "Saffron Garden", look: "botanical", type: "Rug", image: "/catalogue/ac-203.jpg", material: RUG, sizes: RUG_SIZES },
