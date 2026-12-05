@@ -14,6 +14,8 @@ export default function CatalogueAndInquiry({ waLink }) {
   const shown = useMemo(
     () => (filter === "all"
         ? PRODUCTS
+        : filter === "greek"
+        ? PRODUCTS.filter((p) => p.look === "greek")
         : filter === "cushions"
         ? PRODUCTS.filter((p) => p.type === "Cushion cover")
         : PRODUCTS.filter((p) => p.look === filter && p.type !== "Cushion cover")),
