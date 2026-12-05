@@ -102,6 +102,10 @@ export default function Home() {
                 <div><h3>Runners &amp; rounds</h3><p>Hallway runners and round rugs, plus kilim and tribal geometrics.</p></div>
               </a>
               <a href="#catalogue" className="coll">
+                <img src="/catalogue/ac-801.jpg" alt="" />
+                <div><h3>Crewel fabric &amp; curtains</h3><p>Hand crewel embroidery by the metre, made-to-measure curtains and matching cushions.</p></div>
+              </a>
+              <a href="#catalogue" className="coll">
                 <img src="/catalogue/ac-601.jpg" alt="" />
                 <div><h3>Hand-knotted carpets</h3><p>Medallion, Kashan and Bokhara carpets in silk, wool and cotton-silk.</p></div>
               </a>
@@ -245,7 +249,7 @@ export default function Home() {
         <div className="wrap footer-grid">
           <div>
             <div className="brand-name">Anand Creations</div>
-            <p>Kashmiri chain-stitch rugs, runners and cushion covers, and hand-knotted carpets.<br />Manufacturer &amp; exporter since {site.founded}.</p>
+            <p>Kashmiri chain-stitch rugs, runners and cushion covers, crewel fabric and curtains, and hand-knotted carpets.<br />Manufacturer &amp; exporter since {site.founded}.</p>
           </div>
           <div>
             <p><a href={`mailto:${site.email}`}>{site.email}</a></p>

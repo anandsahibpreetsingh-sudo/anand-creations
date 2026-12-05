@@ -68,7 +68,7 @@ p { margin: 0 0 1em; }
 .creds span { font-size: .88rem; opacity: .85; }
 
 /* collections */
-.collections { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 20px; margin-top: 2.5rem; }
+.collections { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; margin-top: 2.5rem; }
 .coll { background: var(--paper); border: 1px solid var(--line); transition: transform .25s, box-shadow .25s; }
 .coll:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -18px rgba(31, 27, 22, .45); }
 .coll img { aspect-ratio: 1; object-fit: cover; width: 100%; }

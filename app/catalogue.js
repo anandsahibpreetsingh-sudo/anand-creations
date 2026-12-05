@@ -9,6 +9,7 @@ export const LOOKS = [
   { id: "kilim", label: "Kilim & tribal" },
   { id: "rounds", label: "Runners & rounds" },
   { id: "greek", label: "Greek collection" },
+  { id: "crewel", label: "Crewel fabric & curtains" },
   { id: "cushions", label: "Chain-stitch cushion covers" },
   { id: "knotted", label: "Hand-knotted carpets" },
 ];
@@ -21,6 +22,8 @@ const SILK = "Hand chain-stitch in pure silk.";
 const RUG_SIZES = "Small accents to large area rugs; custom sizes.";
 const RUNNER_SIZES = "Standard and made-to-measure lengths.";
 const ROUND_SIZES = "Round rugs in several diameters; custom on request.";
+const CREWEL = "Hand crewel embroidery in wool on cotton. Sold by the metre, or made up as curtains and cushion covers.";
+const CREWEL_SIZES = "Fabric by the metre; curtains made to measure, lined or unlined; matching cushions.";
 const CUSHION_SIZES = "Standard square and lumbar sizes; custom on request.";
 
 export const PRODUCTS = [
@@ -208,4 +211,9 @@ export const PRODUCTS = [
   { code: "AC-731", name: "Twilight Village Pair", look: "greek", type: "Cushion cover", image: "/catalogue/ac-731.jpg", material: CUSHION, sizes: CUSHION_SIZES },
   { code: "AC-732", name: "Arched Alley Pair", look: "greek", type: "Cushion cover", image: "/catalogue/ac-732.jpg", material: CUSHION, sizes: CUSHION_SIZES },
   { code: "AC-733", name: "Aegean Wall Hanging", look: "greek", type: "Rug", image: "/catalogue/ac-733.jpg", material: RUG, sizes: RUG_SIZES },
+  { code: "AC-801", name: "Cream Vine", look: "crewel", type: "Crewel fabric", image: "/catalogue/ac-801.jpg", material: CREWEL, sizes: CREWEL_SIZES },
+  { code: "AC-802", name: "Jacobean Garden", look: "crewel", type: "Crewel fabric", image: "/catalogue/ac-802.jpg", material: CREWEL, sizes: CREWEL_SIZES },
+  { code: "AC-803", name: "Pomegranate Trail", look: "crewel", type: "Crewel fabric", image: "/catalogue/ac-803.jpg", material: CREWEL, sizes: CREWEL_SIZES },
+  { code: "AC-804", name: "Red & Blue Blossom", look: "crewel", type: "Crewel fabric", image: "/catalogue/ac-804.jpg", material: CREWEL, sizes: CREWEL_SIZES },
+  { code: "AC-805", name: "Lily Vine", look: "crewel", type: "Crewel fabric", image: "/catalogue/ac-805.jpg", material: CREWEL, sizes: CREWEL_SIZES },
 ];
